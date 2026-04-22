@@ -1,0 +1,9 @@
+﻿texto_original,producto,tipo_reclamo,criticidad,sentimiento_cliente,procede_reclamo
+"Pucha, mi pedido #1234 llegó malazo, la caja estaba rota y el parlante no suena nada. Quiero mi plata ya!",Electrónica,Producto,Alta,Negativo,True
+"Compré una laptop el lunes y me llegó hoy miércoles. Todo perfecto, muy rápido. Lo único es que no me enviaron la boleta.",Electrónica,Producto,Media,Positivo,True
+"Oigan, me han cobrado dos veces el mismo polo en la tarjeta de crédito. Por favor revisen su sistema y hagan el extorno.",Ropa,Pagos,Alta,Negativo,True
+El repartidor fue muy grosero y no quiso subir al tercer piso a pesar de que puse que era entrega en puerta. Pésimo servicio.,Sin información,Logística,Media,Negativo,True
+"Mis zapatillas talla 42 me quedan recontra chicas, ¿puedo cambiarlas por unas 43 o me devuelven el dinero?",Ropa,Producto,Media,Negativo,True
+"Pedí un set de 4 platos y solo me han llegado 3. El paquete vino sellado, así que se olvidaron de empacar uno.",Hogar,Producto,Alta,Negativo,True
+"Hola, se me cayó el celular al agua en la piscina y ahora no prende. Como lo compré hace una semana, quiero que me den uno nuevo por la garantía porque no es justo que se malogre tan rápido.",Electrónica,Producto,Alta,Negativo,False
+"Quiero devolver una freidora de aire que compré hace 2 años porque ya no la uso y me ocupa espacio en la cocina. Está bien cuidada, así que espero mi reembolso completo.",Hogar,Producto,Media,Neutral,False
